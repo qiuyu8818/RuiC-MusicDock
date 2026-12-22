@@ -1,0 +1,44 @@
+# 云端 macOS runner 编译未签名真机 IPA；下载到 Windows 后用 Sideloadly / AltStore 用自己的 Apple ID 签名侧载。
+# 仓库原有 build-mobile.yml 只出模拟器包（不能装到 iPhone），本流程产出 Release-iphoneos 的未签名 .app 打包 IPA。
+
+name: iOS device IPA (unsigned)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build unsigned device app
+        run: |
+          set -euo pipefail
+          xcodebuild -project mobile/ios/MusicDock.xcodeproj \
+            -scheme MusicDock \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath mobile/ios/build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            SWIFT_COMPILATION_MODE=wholemodule \
+            build
+
+      - name: Package IPA
+        run: |
+          set -euo pipefail
+          APP=$(find mobile/ios/build/DerivedData/Build/Products -path "*Release-iphoneos/MusicDock.app" -type d | head -1)
+          test -n "$APP" || { echo "未找到 MusicDock.app 构建产物"; exit 1; }
+          rm -rf mobile/ios/build/Payload mobile/ios/build/MusicDock-ios-unsigned.ipa
+          mkdir -p mobile/ios/build/Payload
+          cp -R "$APP" mobile/ios/build/Payload/
+          (cd mobile/ios/build && zip -r -q MusicDock-ios-unsigned.ipa Payload)
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MusicDock-ios-unsigned
+          path: mobile/ios/build/MusicDock-ios-unsigned.ipa
