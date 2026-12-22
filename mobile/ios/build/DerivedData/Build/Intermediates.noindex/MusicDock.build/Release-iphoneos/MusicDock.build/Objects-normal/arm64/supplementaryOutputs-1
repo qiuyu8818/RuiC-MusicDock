@@ -1,0 +1,12 @@
+{
+  "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/MusicDock.swift" : {
+    "abi-baseline-json" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/MusicDock.abi.json",
+    "const-values" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/MusicDock-primary.swiftconstvalues",
+    "dependencies" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/MusicDock-primary.d",
+    "diagnostics" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/MusicDock-primary.dia",
+    "objc-header" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/MusicDock-Swift.h",
+    "swiftdoc" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/MusicDock.swiftdoc",
+    "swiftmodule" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/MusicDock.swiftmodule",
+    "swiftsourceinfo" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/MusicDock.swiftsourceinfo"
+  }
+}

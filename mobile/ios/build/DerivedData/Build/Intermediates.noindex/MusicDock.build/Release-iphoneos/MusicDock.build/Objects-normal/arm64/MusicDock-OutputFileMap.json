@@ -1,0 +1,56 @@
+{
+  "" : {
+    "const-values" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/MusicDock-primary.swiftconstvalues",
+    "dependencies" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/MusicDock-primary.d",
+    "diagnostics" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/MusicDock-primary.dia",
+    "emit-module-dependencies" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/MusicDock-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/MusicDock-primary-emit-module.dia",
+    "pch" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/MusicDock-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/MusicDock-primary.swiftdeps"
+  },
+  "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/Account.swift" : {
+    "index-unit-output-path" : "/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/Account.o",
+    "llvm-bc" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/Account.bc",
+    "object" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/Account.o"
+  },
+  "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/Accounts.swift" : {
+    "index-unit-output-path" : "/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/Accounts.o",
+    "llvm-bc" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/Accounts.bc",
+    "object" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/Accounts.o"
+  },
+  "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/Authorization.swift" : {
+    "index-unit-output-path" : "/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/Authorization.o",
+    "llvm-bc" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/Authorization.bc",
+    "object" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/Authorization.o"
+  },
+  "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/Library.swift" : {
+    "index-unit-output-path" : "/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/Library.o",
+    "llvm-bc" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/Library.bc",
+    "object" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/Library.o"
+  },
+  "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/MusicDock.swift" : {
+    "index-unit-output-path" : "/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/MusicDock.o",
+    "llvm-bc" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/MusicDock.bc",
+    "object" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/MusicDock.o"
+  },
+  "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/Orb.swift" : {
+    "index-unit-output-path" : "/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/Orb.o",
+    "llvm-bc" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/Orb.bc",
+    "object" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/Orb.o"
+  },
+  "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/Player.swift" : {
+    "index-unit-output-path" : "/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/Player.o",
+    "llvm-bc" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/Player.bc",
+    "object" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/Player.o"
+  },
+  "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/Sources.swift" : {
+    "index-unit-output-path" : "/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/Sources.o",
+    "llvm-bc" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/Sources.bc",
+    "object" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/Sources.o"
+  },
+  "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "index-unit-output-path" : "/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/runner/work/RuiC-MusicDock/RuiC-MusicDock/mobile/ios/build/DerivedData/Build/Intermediates.noindex/MusicDock.build/Release-iphoneos/MusicDock.build/Objects-normal/arm64/GeneratedAssetSymbols.o"
+  }
+}
