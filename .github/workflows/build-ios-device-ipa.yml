@@ -1,6 +1,3 @@
-# 云端 macOS runner 编译未签名真机 IPA；下载到 Windows 后用 Sideloadly / AltStore 用自己的 Apple ID 签名侧载。
-# 仓库原有 build-mobile.yml 只出模拟器包（不能装到 iPhone），本流程产出 Release-iphoneos 的未签名 .app 打包 IPA。
-
 name: iOS device IPA (unsigned)
 
 on:
@@ -9,7 +6,7 @@ on:
     branches: [main]
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -39,6 +36,24 @@ jobs:
           mkdir -p mobile/ios/build/Payload
           cp -R "$APP" mobile/ios/build/Payload/
           (cd mobile/ios/build && zip -r -q MusicDock-ios-unsigned.ipa Payload)
+
+      - name: Publish IPA to ios-artifacts branch
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          BRANCH=ios-artifacts
+          mkdir -p /tmp/ipa-pub
+          cp mobile/ios/build/MusicDock-ios-unsigned.ipa /tmp/ipa-pub/MusicDock-ios-unsigned.ipa
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git branch -D "$BRANCH" 2>/dev/null || true
+          git checkout --orphan "$BRANCH"
+          git rm -rf .
+          cp /tmp/ipa-pub/MusicDock-ios-unsigned.ipa ./MusicDock-ios-unsigned.ipa
+          git add -A
+          git commit -m "Publish unsigned IPA $(date -u +%Y%m%dT%H%M%SZ)"
+          git push origin "$BRANCH" --force
 
       - uses: actions/upload-artifact@v4
         with:
